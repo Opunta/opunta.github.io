@@ -883,6 +883,48 @@
 </main>
 </div>
 
+<div class="page-view" id="page-surum-anahtari" data-route="surum-anahtari" hidden>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <h1 data-i18n="key.title">Sürüm İmza Anahtarı</h1>
+      <p class="lead" data-i18n-html="key.lead"><span class="brand-word">opunta</span> sunucu sürümleri bu anahtarla imzalanır. Bir sürüm arşivini açmadan önce imzasını bu anahtarla doğrulayın.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="key-page">
+      <div class="card">
+        <h3 data-i18n="key.fp.title">Parmak izi</h3>
+        <pre class="key-block">SHA256:3YDcyLvurR2LItjWFYkmqN1YB/97x1aft3TJUL5j3Do</pre>
+      </div>
+      <div class="card">
+        <h3 data-i18n="key.line.title">Anahtar satırı</h3>
+        <p data-i18n-html="key.line.p">Bu satırı <code>allowed_signers</code> adlı bir dosyaya kaydedin ya da düz metin olarak indirin: <a href="release-key.txt">opunta.com/release-key.txt</a></p>
+        <pre class="key-block">opunta-release ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHSPjk44Q4et5Jzb+YzqHkelrIvkStO+iybbCjWVApG7</pre>
+      </div>
+      <div class="card">
+        <h3 data-i18n="key.verify.title">Arşivi doğrulama</h3>
+        <p data-i18n="key.verify.p1">Arşivin bulunduğu dizinde şu komutu çalıştırın:</p>
+        <pre class="key-block">ssh-keygen -Y verify -f allowed_signers -I opunta-release -n opunta-release \
+  -s opunta-&lt;release&gt;.tar.sig &lt; opunta-&lt;release&gt;.tar</pre>
+        <p data-i18n-html="key.verify.p2">Komutun yazdığı <code>SHA256:...</code> parmak izi yukarıdakiyle aynı olmalıdır. Komut başarısız olursa ya da parmak izleri farklıysa arşivi açmayın ve Opunta Teknoloji'deki bağlantınıza haber verin. Ayrıntılar, sunucu kurulum kılavuzunun “Arşivin bize ait olduğunu kontrol edin” bölümündedir.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="key.why.title">Neden burada?</h3>
+        <p data-i18n="key.why.p">Sürüm arşivleri bu siteden dağıtılmaz. Anahtarı indirmeden ayrı bir kanaldan almanız, bir arşivi değiştirebilecek birinin anahtarı da onunla birlikte değiştirmesini önler.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="key.change.title">Anahtar değiştiğinde</h3>
+        <p data-i18n="key.change.p">Yeni bir anahtar, onunla imzalanan ilk sürümden önce, geçerli anahtarla imzalanmış bir sürümün içinde gelir. Böylece kurulu sürümünüz sonraki yükseltmeyi yeni anahtarla da doğrulayabilir. Bu sayfa, yeni bir kurulumun güvenebileceği anahtarları her zaman gösterir.</p>
+      </div>
+      </div>
+    </div>
+  </section>
+</main>
+</div>
+
 <footer class="site-footer">
   <div class="container footer-inner">
     <a class="footer-brand" href="#/">
@@ -891,7 +933,8 @@
       <span class="wordmark">opunta</span>
     </a>
     <span class="footer-tag" data-i18n="footer.tag">Güvenli İnternet Tarayıcı ve Yapay Zeka Yönetişim Platformu</span>
-    <nav class="footer-links" aria-label="Sosyal">
+    <nav class="footer-links" aria-label="Bağlantılar">
+      <a href="#/surum-anahtari" data-i18n="footer.releasekey">Sürüm imza anahtarı</a>
       <a href="https://www.linkedin.com/company/opunta" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://www.instagram.com/opuntacom" target="_blank" rel="noopener">Instagram</a>
     </nav>

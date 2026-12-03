@@ -1,7 +1,7 @@
 /* ---------- Erken yönlendirici: içerik inmeden önce menü çalışsın ---------- */
 (function () {
   "use strict";
-  var TITLES = {"index": "opunta — Güvenli İnternet Tarayıcı ve Yapay Zeka Yönetişim Platformu", "kisisel-faydalar": "Neden opunta İnternet Tarayıcı Kullanmalıyım? — Kişisel Faydalar", "kurumsal-faydalar": "Kurumsal Faydalar — opunta", "yapay-zeka-yonetisim": "Yapay Zeka Yönetişim — opunta", "teknik-ozellikler": "Teknik Özellikler — opunta", "hakkimizda": "Hakkımızda — opunta", "iletisim": "İletişim — opunta"};
+  var TITLES = {"index": "opunta — Güvenli İnternet Tarayıcı ve Yapay Zeka Yönetişim Platformu", "kisisel-faydalar": "Neden opunta İnternet Tarayıcı Kullanmalıyım? — Kişisel Faydalar", "kurumsal-faydalar": "Kurumsal Faydalar — opunta", "yapay-zeka-yonetisim": "Yapay Zeka Yönetişim — opunta", "teknik-ozellikler": "Teknik Özellikler — opunta", "hakkimizda": "Hakkımızda — opunta", "iletisim": "İletişim — opunta", "surum-anahtari": "Sürüm İmza Anahtarı — opunta"};
   function views() { return Array.prototype.slice.call(document.querySelectorAll(".page-view")); }
   function routeFromHash() {
     var h = (location.hash || "").replace(/^#\/?/, "").replace(/\/$/, "");

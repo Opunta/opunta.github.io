@@ -1,0 +1,8 @@
+# opunta release signing key (Opunta Teknoloji)
+# Fingerprint: SHA256:3YDcyLvurR2LItjWFYkmqN1YB/97x1aft3TJUL5j3Do
+#
+# Save this file as allowed_signers, then run, in the directory that holds the archive:
+#   ssh-keygen -Y verify -f allowed_signers -I opunta-release -n opunta-release \
+#     -s opunta-<release>.tar.sig < opunta-<release>.tar
+# https://opunta.com/#/surum-anahtari
+opunta-release ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHSPjk44Q4et5Jzb+YzqHkelrIvkStO+iybbCjWVApG7

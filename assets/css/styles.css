@@ -588,3 +588,12 @@ h1,h2,h3,h4{font-family:'Helvetica Neue',Helvetica,Arial,'Segoe UI','Liberation 
 }
 
 .page-view[hidden]{display:none}
+
+/* Sürüm imza anahtarı sayfası */
+.key-page{display:grid;gap:20px;max-width:880px}
+.key-page code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em}
+.key-block{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;line-height:1.55;
+  white-space:pre-wrap;overflow-wrap:anywhere;margin-top:10px;padding:12px 14px;
+  background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--text);
+}
